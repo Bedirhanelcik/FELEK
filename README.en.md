@@ -3,9 +3,9 @@
 <p align="center">A film you scroll through, from orbit down to the road.<br>Design, sound and development: <a href="https://www.linkedin.com/in/bedirhanelcik/">Bedirhan Elçik</a></p>
 <p align="center"><a href="README.md">Türkçe</a></p>
 
-[![Moments from the film: satellite, clouds, New York, chip, car](medya/kapak.webp)](medya/felek.mp4)
+[![Moments from the film: satellite, clouds, New York, chip, car](medya/kapak.webp)](medya/film.mp4)
 
-<p align="center"><b><a href="medya/felek.mp4">Watch the whole film with sound</a></b> (83 seconds)</p>
+<p align="center"><b><a href="medya/film.mp4">Watch the whole film with sound</a></b> (83 seconds) · <a href="https://github.com/Bedirhanelcik/FELEK/raw/main/medya/felek.mp4">download in high quality</a> (33 MB)</p>
 
 As a piece of design, this is the best work I have made so far.
 
