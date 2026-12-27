@@ -2,7 +2,7 @@
 <h1 align="center">FELEK</h1>
 <p align="center">A film you scroll through, from orbit down to the road.<br>Design, sound and development: <a href="https://www.linkedin.com/in/bedirhanelcik/">Bedirhan Elçik</a></p>
 <p align="center"><a href="README.tr.md">For Turkish</a></p>
-Live:https://felekweb.vercel.app/
+
 ![Moments from the film: satellite, clouds, New York, chip, car](medya/kapak.webp)
 
 <p align="center"><b>Watch the whole film with sound (83 seconds)</b></p>
@@ -10,7 +10,7 @@ Live:https://felekweb.vercel.app/
 https://github.com/user-attachments/assets/4ba1bf5b-3739-49d1-8f18-db9b698f2a6e
 
 <p align="center"><a href="https://github.com/Bedirhanelcik/FELEK/raw/main/medya/felek.mp4">Download in high quality</a> (33 MB)</p>
-
+Live:https://felekweb.vercel.app/
 As a piece of design, this is the best work I have made so far.
 
 FELEK follows an artificial intelligence from a satellite, through the clouds, New York, a server room and the inside of a chip, to a car on the road. There are no cuts and no page changes. You scroll, the camera falls from 408 kilometers up to 18 meters below ground, and then it puts you behind the wheel.
