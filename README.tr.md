@@ -3,9 +3,13 @@
 <p align="center">Yörüngeden yola inen, kaydırdıkça ilerleyen bir film.<br>Tasarım, ses ve geliştirme: <a href="https://www.linkedin.com/in/bedirhanelcik/">Bedirhan Elçik</a></p>
 <p align="center"><a href="README.md">For English</a></p>
 
-[![Filmden kesitler: uydu, bulutlar, New York, çip, araba](medya/kapak.webp)](https://github.com/Bedirhanelcik/FELEK/raw/main/medya/film.mp4)
+![Filmden kesitler: uydu, bulutlar, New York, çip, araba](medya/kapak.webp)
 
-<p align="center"><b><a href="https://github.com/Bedirhanelcik/FELEK/raw/main/medya/film.mp4">Filmin tamamını sesli izlemek için indir</a></b> (83 saniye, 9 MB) · <a href="https://github.com/Bedirhanelcik/FELEK/raw/main/medya/felek.mp4">yüksek kalite</a> (33 MB)</p>
+<p align="center"><b>Filmin tamamını sesli izle (83 saniye)</b></p>
+
+https://github.com/user-attachments/assets/4ba1bf5b-3739-49d1-8f18-db9b698f2a6e
+
+<p align="center"><a href="https://github.com/Bedirhanelcik/FELEK/raw/main/medya/felek.mp4">Yüksek kalitede indir</a> (33 MB)</p>
 
 Tasarım anlamında bugüne kadar yaptığım en iyi iş bu.
 
